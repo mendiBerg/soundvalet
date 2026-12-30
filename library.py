@@ -18,7 +18,7 @@ LIBRARY = Path(__file__).resolve().parent / "library"
 FILES = {"model.glb": 20 * 1024 * 1024, "picture.png": 1024 * 1024, "info.json": 8 * 1024}
 MOST_TRIANGLES = 300_000
 ALLOWED_EXTENSIONS = {"KHR_mesh_quantization"}
-LICENCES = {"CC0 1.0", "CC BY 4.0", "CC BY-SA 4.0"}
+LICENCES = {"For SoundValet only", "CC0 1.0", "CC BY 4.0", "CC BY-SA 4.0"}
 TEXT = re.compile(r"[^\x00-\x1f\x7f<>]{1,60}")
 ID = re.compile(r"[0-9A-F]{8}-[0-9A-F]{4}")
 

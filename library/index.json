@@ -1,3 +1,42 @@
 {
- "models": []
+ "models": [
+  {
+   "folder": "jabra-elite-4-active",
+   "brand": "Jabra",
+   "model": "Elite 4 Active",
+   "names": [
+    "Jabra Elite 4 Active"
+   ],
+   "ids": [],
+   "by": "SoundValet",
+   "licence": "For SoundValet only",
+   "glb": {
+    "bytes": 1118420,
+    "sha256": "fdb545bffefd7b2b863f179b26b79f566ed0aab92f5f15c469407b5afd022bd0"
+   },
+   "picture": {
+    "bytes": 125804,
+    "sha256": "a4bd03ce400be0cb71682a7ba1e82f7fb4b4a54305aa43a09ceb6209c3835c62"
+   }
+  },
+  {
+   "folder": "razer-barracuda-x",
+   "brand": "Razer",
+   "model": "Barracuda X",
+   "names": [
+    "Razer Barracuda X"
+   ],
+   "ids": [],
+   "by": "SoundValet",
+   "licence": "For SoundValet only",
+   "glb": {
+    "bytes": 1087272,
+    "sha256": "9111c533a1d3629b4152df020eae778e30c6aad46f28b1236390f2dd412ef22c"
+   },
+   "picture": {
+    "bytes": 141049,
+    "sha256": "b8adc4029fcfdaa191f31740d8b12719ca31975a5de6cd40329521599f2cd71b"
+   }
+  }
+ ]
 }

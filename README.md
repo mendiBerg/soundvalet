@@ -41,8 +41,13 @@ Each one has a folder `library/<brand>-<model>` in lower case with three files:
 ```
 
 `names` are the names that the headphones have in Bluetooth, and `ids` their maker and
-product number as Windows shows them. One of both is enough. The licence is
-`CC0 1.0`, `CC BY 4.0` or `CC BY-SA 4.0`.
+product number as Windows shows them. One of both is enough. An entry `view` with four
+numbers may tell how the model is turned at first.
+
+The licence is `CC0 1.0`, `CC BY 4.0`, `CC BY-SA 4.0` or `For SoundValet only`. The last
+one means that the model may be shown in SoundValet and kept here, and nothing else.
+Models are made by their makers, and not made or approved by the brands of the
+headphones.
 
 ### Parts that move
 
