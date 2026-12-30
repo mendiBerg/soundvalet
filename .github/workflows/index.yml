@@ -1,0 +1,27 @@
+name: List the models
+on:
+  push:
+    branches: [main]
+    paths: ["library/**", "library.py"]
+permissions:
+  contents: write
+concurrency: index
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      # A model with a problem is left out of the list, and the run fails after it.
+      - id: check
+        continue-on-error: true
+        run: python3 library.py index
+      - run: |
+          git add library/index.json
+          git diff --cached --quiet && exit
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "List the models"
+          git push
+      - if: steps.check.outcome == 'failure'
+        run: exit 1
