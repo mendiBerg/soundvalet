@@ -1,23 +1,49 @@
 # SoundValet
 
-SoundValet is a small Windows 11 app that sits next to the clock. When you play
-something new, whatever played before fades out and pauses. It shows the battery of
-your headphones, and a 3D model of them that you can turn around.
+SoundValet is a small Windows app that sits next to the clock and looks after your sound
+and your headphones.
 
-This is the place for its downloads and for the library of 3D models.
+- **One sound at a time.** When you play something new, whatever played before fades out
+  and pauses. It continues when the new one ends.
+- **One shortcut for everything.** Ctrl+Shift+F9 pauses all media, and continues it on
+  the next press.
+- **AirPods and Beats.** Battery levels in the window, and in a small popup when you open
+  the case. Media pauses when you take an earbud out.
+- **Your headphones in 3D.** Turn the model around with the mouse. The AirPods Pro 2 are
+  built in, and others come from the library below.
+- **Connects by itself.** The headphones you used last connect when you start using the
+  PC. You can turn this off in Settings.
+- **Starts with Windows and keeps itself up to date**, if you want it to.
+
+While AirPods play sound, they report only one of the two earbuds, so taking out the
+other one may not pause.
+
+This is the place for the downloads and for the library of 3D models.
 
 ## Download
 
-The newest version is under [Releases](../../releases/latest).
+1. Get `SoundValet-X.Y.Z-Setup.exe` from the newest version under [Releases](../../releases).
+2. Open it. It installs for you only, and needs no administrator.
+3. The file is not signed, so Windows may say that it protected your PC. Choose
+   **More info**, then **Run anyway**.
+
+It needs Windows 11, or Windows 10 from version 1809, with 64 bit. To remove it, use
+Windows Settings > Apps.
 
 ## The library
+
+| | Headphones | Notes |
+| --- | --- | --- |
+| <img src="library/jabra-elite-4-active/picture.png" width="140" alt="Jabra Elite 4 Active"> | Jabra Elite 4 Active | Dark blue, with a case that opens |
+| <img src="library/razer-barracuda-x/picture.png" width="140" alt="Razer Barracuda X"> | Razer Barracuda X | |
 
 When you connect headphones that are in the library, the app downloads their model
 once and keeps it.
 
 To add a model, open **Settings** in the app and choose **Add a 3D model**. The app
 shows the model, asks which headphones it is for, and sends it here as a pull request.
-It is checked before it shows up in the app for everyone.
+It is checked before it shows up in the app for everyone. New models are looked at twice
+a day. Sending one needs a free GitHub account.
 
 ### What a model looks like
 
@@ -69,3 +95,7 @@ gets there with the earbuds out, with them in, and with the lid shut. The fourth
 
 `python3 library.py check <folder>` checks a model. The list in `library/index.json` is
 written by GitHub, so please don't change it by hand.
+
+---
+
+Created by Mendi Berg. Not connected to Apple, Jabra, Razer or other makers of headphones.
