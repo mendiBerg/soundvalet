@@ -34,6 +34,7 @@ Windows Settings > Apps.
 
 | | Headphones | Notes |
 | --- | --- | --- |
+| <img src="library/apple-airpods-pro-2/picture.png" width="140" alt="Apple AirPods Pro 2"> | Apple AirPods Pro 2 | Also built into the app, which does not download it again |
 | <img src="library/jabra-elite-4-active/picture.png" width="140" alt="Jabra Elite 4 Active"> | Jabra Elite 4 Active | Dark blue, with a case that opens |
 | <img src="library/razer-barracuda-x/picture.png" width="140" alt="Razer Barracuda X"> | Razer Barracuda X | |
 
