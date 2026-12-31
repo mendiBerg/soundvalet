@@ -10,9 +10,11 @@ and your headphones.
 - **AirPods and Beats.** Battery levels in the window, and in a small popup when you open
   the case. Media pauses when you take an earbud out.
 - **Your headphones in 3D.** Turn the model around with the mouse. The AirPods Pro 2 are
-  built in, and others come from the library below.
+  move with the real ones: the lid, and each earbud in or out of the case. Other models
+  come from the library below, and all of them are on your PC.
 - **Connects by itself.** The headphones you used last connect when you start using the
-  PC. You can turn this off in Settings.
+  PC. You can turn this off in Settings, and connect or disconnect them yourself with
+  the button below them.
 - **Starts with Windows and keeps itself up to date**, if you want it to.
 
 While AirPods play sound, they report only one of the two earbuds, so taking out the
@@ -38,8 +40,8 @@ Windows Settings > Apps.
 | <img src="library/jabra-elite-4-active/picture.png" width="140" alt="Jabra Elite 4 Active"> | Jabra Elite 4 Active | Dark blue, with a case that opens |
 | <img src="library/razer-barracuda-x/picture.png" width="140" alt="Razer Barracuda X"> | Razer Barracuda X | |
 
-When you connect headphones that are in the library, the app downloads their model
-once and keeps it.
+The installer puts these on your PC. Models that are added later are downloaded once, by
+themselves, and kept. The app loads only the one of your headphones.
 
 To add a model, open **Settings** in the app and choose **Add a 3D model**. The app
 shows the model, asks which headphones it is for, and sends it here as a pull request.
