@@ -1,6 +1,26 @@
 {
  "models": [
   {
+   "folder": "apple-airpods-pro-2",
+   "brand": "Apple",
+   "model": "AirPods Pro 2",
+   "names": [],
+   "ids": [
+    "0001004C-2014",
+    "0001004C-2024"
+   ],
+   "by": "SoundValet",
+   "licence": "For SoundValet only",
+   "glb": {
+    "bytes": 2221976,
+    "sha256": "7a9cbe46efb1c4df53515a549e2845c03f8daafff2ea358d36a352a8615370a1"
+   },
+   "picture": {
+    "bytes": 125534,
+    "sha256": "529841e0c8b3917dafbb8ec77867901a0e8b9454b7bf812eb9e0675e8244a7f3"
+   }
+  },
+  {
    "folder": "jabra-elite-4-active",
    "brand": "Jabra",
    "model": "Elite 4 Active",
