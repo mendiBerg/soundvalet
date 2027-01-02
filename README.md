@@ -12,9 +12,10 @@ and your headphones.
 - **Your headphones in 3D.** Turn the model around with the mouse. The AirPods Pro 2 are
   move with the real ones: the lid, and each earbud in or out of the case. Other models
   come from the library below, and all of them are on your PC.
-- **Connects by itself.** The headphones you used last connect when you start using the
-  PC. You can turn this off in Settings, and connect or disconnect them yourself with
-  the button below them.
+- **Connects by itself.** The headphones you used last connect when you come to the PC,
+  but only while you use the keyboard or the mouse. When you disconnect them, or a phone
+  takes them, they stay disconnected until you press **Connect**. You can change this in
+  Settings.
 - **Starts with Windows and keeps itself up to date**, if you want it to.
 
 While AirPods play sound, they report only one of the two earbuds, so taking out the
